@@ -9,22 +9,20 @@ redirect_from:
 ---
 
 Hi there\
-My name is Daniel Jin(金). I am currently MS student in Computer Science at NYU Courant, having completed my undergraduate studies at Rutgers University with a double major in Computer Science and Mathematics and a minor in Linguistics.
+My name is Daniel Jin(金). I am a Full-Stack Software Engineer at [Project Pluto](https://terminal-x.ai), where I work on distributed systems and data infrastructure. I hold an MS in Computer Science from NYU Courant and a BS in Computer Science and Mathematics (minor in Linguistics) from Rutgers University, where I graduated with great distinction.
 
-I am passionate about **"making sense"**. Which (un?)luckily has becoming more important and difficult in the recent years with the advancement of generative AI; As these models operate in ways that often feel like a black box, my goal is not just to use them but to understand and explain its inner workings.
-
-This passion for making sense has led me to develop a diversed background, here are some of them: (``sort(interests, key=lambda x: -len(x))``)
-- AI 
+I am passionate about **"making sense"** — of systems, of languages, and of the tools we build to reason about both. That's shown up as a diverse set of interests over the years: (``sort(interests, key=lambda x: -len(x))``)
+- distributed systems
+- compilers and language implementation
+- AI
 - NLP
-- compilers
-- redictive analytics
 - formal language theory
 - computational linguistics
 - algorithms (especially graph theory)
 
-Notably, I have been teaching computer science at the university level since 2019, thanks to the awsome [Learning Assistant (LA) Program](https://ceils.ucla.edu/learning-communities-trainings/learning-assistant-program/). Since then, I have led recitation sections, designed course materials for **intro to computer science and data structures**. Which has helped thousands of students to the path of computer science. Other than that, I've worked as an intern in 2024 as a product manager for LLM 2C product at Baidu, and currently working on predictive analysis paper on NYC public transit's relationship with retail.
+At Project Pluto, I've overhauled our distributed workflow engine (cutting infrastructure costs 75%), built financial data pipelines serving 6,000+ queries a day, and led the v2 rebuild of our platform's frontend. Outside of work, I've built [MiniOO](https://github.com/v0lv0/minioo), an object-oriented language interpreter in OCaml with a type checker, and previously interned as a product manager on an LLM-powered BI product at Baidu.
 
-As right now, I thrive at the intersection of **AI, NLP, and computational linguistics**, aiming not only to use the technology but also to **explain them**.
+I've also been teaching computer science at the university level since 2019, thanks to the awesome [Learning Assistant (LA) Program](https://ceils.ucla.edu/learning-communities-trainings/learning-assistant-program/) — leading recitation sections and designing course materials for intro to computer science and data structures at Rutgers and NYU.
 
 ## (Programming) languages
 

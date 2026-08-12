@@ -8,7 +8,7 @@
     left=1.5 cm, % seperation between body and page edge from the left
     right=1.5 cm, % seperation between body and page edge from the right
     footskip=1.0 cm, % seperation between body and footer
-    % showframe % for debugging 
+    % showframe % for debugging
 ]{geometry} % for adjusting page geometry
 \usepackage{titlesec} % for customizing section titles
 \usepackage{tabularx} % for making tables with fixed width columns
@@ -179,29 +179,44 @@
         \kern 5.0 pt%
         \mbox{\hrefWithoutArrow{https://github.com/v0lv0}{\color{blue}\underline{Github}}}%
     \end{header}
-    
-    
-    % \section{Summary}
-    % \begin{onecolentry}
-    %     NYU Computer Science Master's student with a passion for \textbf{AI, mathematical problem-solving, and programming}. \\
-    %     \vspace{2 pt}
-    %     Teaching and designing curricula for computer science courses for over 5 years, specializing in data structures and algorithms. And very familar with fundation of programming languages.
-    %     \vspace{2 pt}
-    %     Worked as a \textbf{AI Product Manager} at \textbf{Baidu} (\$32B AI leader), leading LLM-powered business intelligence tools.\\
-    % \end{onecolentry}
-    
+
+
     \section{Summary}
     \begin{onecolentry}
-        \large Full-stack software engineer with production experience in \textbf{distributed systems and data pipelines}. Built Temporal-based workflow infrastructure and financial data ingestion systems processing 6,000+ daily queries. Strong background in ML, algorithms, and systems design.\normalsize
+        \large Full-stack software engineer with production experience in \textbf{distributed systems and data infrastructure}. Overhauled a distributed workflow engine and built high-throughput financial data pipelines serving 6,000+ queries/day, cutting infrastructure costs 75\%. Background in \textbf{OCaml} and language implementation, with graduate coursework spanning compilers, formal methods, and distributed systems.\normalsize
     \end{onecolentry}
-    
+
     \vspace{5 pt - 0.3 cm}
+
+    \section{Experience}
+        \begin{twocolentry}
+            {May 2025 – Present}
+            \textbf{Full-Stack Software Engineer}, Project Pluto (\hrefWithoutArrow{https://terminal-x.ai}{\color{blue}\underline{Terminal X}}) -- New York City, NY
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Overhauled Temporal distributed workflow engine — upgraded library, fixed activity termination propagation, and implemented timeout hierarchy; reduced infrastructure costs by 75\% through workflow optimizations
+                \item Built automated data ingestion pipelines for 10+ financial sources (SEC, Green Street, thefly, Quartr) with real-time monitoring dashboards, supporting 6,000+ queries per day
+                \item Led v2 frontend implementation — rebuilt the entire platform UI including landing page, answer page, source table, data room, and chat interface across the full stack (React, Node.js, gRPC, Prisma)
+                \item Executed zero-downtime database migrations on production MySQL
+            \end{highlights}
+        \end{onecolentry}
+        \vspace{0.2 cm}
+
+        \begin{twocolentry}{
+            Jun 2024 – Aug 2024
+        }
+            \textbf{Product Management Intern}, Baidu -- Beijing\end{twocolentry}
+
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            Shipped an LLM-powered natural-language-to-SQL BI product at a \$32B AI company, coordinating with engineering on production LLM integration; managed delivery of 5 customer-facing products, cutting time-to-delivery 40\%.
+        \end{onecolentry}
 
     \section{Education}
 
-
-
-        
         \begin{twocolentry}{
             Sep 2023 – May 2025
         }
@@ -241,46 +256,10 @@
             \end{itemize}
         \end{onecolentry}
 
-    % \section{123}
-
-
-
-        
-    %     \begin{onecolentry}
-    %         \href{https://github.com/sinaatalay/rendercv}{RenderCV} is a LaTeX-based CV/resume framework. It allows you to create a high-quality CV or resume as a PDF file from a YAML file, with \textbf{full Markdown syntax support} and \textbf{complete control over the LaTeX code}.
-    %     \end{onecolentry}
-
-    %     \vspace{0.2 cm}
-
-    %     \begin{onecolentry}
-    %         The boilerplate content is taken from \href{https://github.com/dnl-blkv/mcdowell-cv}{here}, where a \textit{clean and tidy CV} pattern is proposed by \textbf{\href{https://www.gayle.com/}{Gayle Laakmann McDowell}}.
-    %     \end{onecolentry}
-
-
-    
-    % \section{Quick Guide}
-
-    % \begin{onecolentry}
-    %     \begin{highlightsforbulletentries}
-
-
-    %     \item Each section title is arbitrary, and each section contains a list of entries.
-
-    %     \item There are 7 unique entry types: \textit{BulletEntry}, \textit{TextEntry}, \textit{EducationEntry}, \textit{ExperienceEntry}, \textit{NormalEntry}, \textit{PublicationEntry}, and \textit{OneLineEntry}.
-
-    %     \item Select a section title, pick an entry type, and stasrt writing your section!
-
-    %     \item \href{https://docs.rendercv.com/user_guide/}{Here}, you can find a comprehensive user guide for RenderCV.
-
-
-    %     \end{highlightsforbulletentries}
-    % \end{onecolentry}
-
-
     \section{Skills}
 
         \begin{onecolentry}
-            \textbf{Programming Languages:}  Java, Python, C, C++, OCaml, JavaScript, TypeScript, Go, \LaTeX, SQL, Coq, L$\exists\forall$N
+            \textbf{Programming Languages:} OCaml, Java, Python, C, C++, JavaScript, TypeScript, Go, SQL, \LaTeX; Coq, L$\exists\forall$N (coursework)
         \end{onecolentry}
         \vspace{0.08 cm}
         \begin{onecolentry}
@@ -288,46 +267,16 @@
         \end{onecolentry}
         \vspace{0.08 cm}
         \begin{onecolentry}
-            \textbf{Specialized Skills:} Machine Learning, NLP, Compiler Design, Formal Verification, Unit Testing, Distributed Systems
-        \end{onecolentry}
-    \section{Experience}
-        \begin{twocolentry}
-            {May 2025 – Present}
-            \textbf{Full-Stack Software Engineer}, Project Pluto (\hrefWithoutArrow{https://terminal-x.ai}{\color{blue}\underline{Terminal X}}) -- New York City, NY
-        \end{twocolentry}
-
-        \vspace{0.10 cm}
-        \begin{onecolentry}
-            \begin{highlights}
-                \item Overhauled Temporal distributed workflow engine — upgraded library, fixed activity termination propagation, and implemented timeout hierarchy; reduced infrastructure costs by 75\% through workflow optimizations
-                \item Built automated data ingestion pipelines for 10+ financial sources (SEC, Green Street, thefly, Quartr) with real-time monitoring dashboards, supporting 6,000+ queries per day
-                \item Led v2 frontend implementation — rebuilt the entire platform UI including landing page, answer page, source table, data room, and chat interface across the full stack (React, Node.js, gRPC, Prisma)
-                \item Executed zero-downtime database migrations on production MySQL
-            \end{highlights}
-        \end{onecolentry}
-        \vspace{0.2 cm}
-
-        \begin{twocolentry}{
-            Jun 2024 – Aug 2024
-        }
-            \textbf{Product Management Intern}, Baidu -- Beijing\end{twocolentry}
-
-        \vspace{0.10 cm}
-        \begin{onecolentry}
-            \begin{highlights}
-                \item Worked cross-functionally with engineering and data teams at a \$32B AI company to ship an LLM-powered natural language SQL product for enterprise business intelligence
-                \item Designed and monitored production integration with AppBuilder, Baidu's internal LLM platform, coordinating with engineers on API contracts and rollout
-                \item Managed delivery of 5 customer-facing products, reducing time-to-delivery by 40\% through cross-team coordination
-            \end{highlights}
+            \textbf{Specialized Skills:} Distributed Systems, Compiler Design, Machine Learning, Unit Testing, NLP, Formal Methods (coursework)
         \end{onecolentry}
 
     \section{Projects}
         \begin{onecolentry}
-            \textbf{Transit-Driven Retail} — AI model predicting NYC retail vacancies using transit and crime data \hfill \textit{2024}
+            \textbf{MiniOO} (\href{https://github.com/v0lv0/minioo.git}{\color{blue}{github}}) — object-oriented language interpreter in \textbf{OCaml}: recursive-descent parser (Menhir/ocamllex), small-step operational semantics, and a static type checker \hfill \textit{2023}
         \end{onecolentry}
         \vspace{0.05 cm}
         \begin{onecolentry}
-            \textbf{MiniOO} (\href{https://github.com/v0lv0/minioo.git}{\color{blue}{github}}) — OO interpreter with type checking in OCaml \hfill \textit{2023}
+            \textbf{Transit-Driven Retail} — AI model predicting NYC retail vacancies using transit and crime data \hfill \textit{2024}
         \end{onecolentry}
         \vspace{0.05 cm}
         \begin{onecolentry}
@@ -340,39 +289,27 @@
             \textbf{Data Structure Course Assistant}, New York University -- New York City, NY
         \end{twocolentry}
 
-        \vspace{0.10 cm}
+        \vspace{0.08 cm}
         \begin{onecolentry}
-            \begin{highlights}
-                \item Developed unit testing tools using JUnit in Java and shell, used to grade 800+ students' assignments per semester
-                \item Independently led recitations and office hours for 60+ students per semester, with 100\% positive feedback
-            \end{highlights}
+            Developed JUnit/shell grading tools used for 800+ students' assignments per semester; independently led recitations and office hours for 60+ students per semester (100\% positive feedback)
         \end{onecolentry}
 
-        \vspace{0.2 cm}
+        \vspace{0.15 cm}
 
         \begin{twocolentry}
             {Sep 2020 – Dec 2023}
             \textbf{Intro to CS Head TA}, Rutgers University -- New Brunswick, NJ
         \end{twocolentry}
 
-        \vspace{0.10 cm}
+        \vspace{0.08 cm}
         \begin{onecolentry}
-            \begin{highlights}
-                \item Designed all recitation materials for a 1000+ student intro CS course in Java and led weekly sections
-                \item Trained and managed 30+ section leaders per semester, fostering consistent and effective teaching among all sections
-            \end{highlights}
+            Designed recitation materials and led weekly sections for a 1000+ student intro CS course; trained and managed 30+ section leaders per semester
         \end{onecolentry}
-    
+
     \section{Achievements}
         \begin{onecolentry}
-            \begin{highlightsforbulletentries}
-                \item 2nd place, 2020 Princeton Micro-mouse Competition (East Coast) — Rutgers IEEE Robotics Team
-                \item Built autonomous vehicle for IGVC; trained obstacle detection models in ROS — Rutgers IEEE
-            \end{highlightsforbulletentries}
+            2nd place, 2020 Princeton Micro-mouse Competition (East Coast) — Rutgers IEEE Robotics Team; built autonomous vehicle for IGVC, training obstacle detection models in ROS
         \end{onecolentry}
-        
-        
-
 
 
 \end{document}
