@@ -13,14 +13,7 @@ redirect_from:
 
 Summary
 ======
-Full-stack software engineer with production experience in distributed systems and data pipelines. Built Temporal-based workflow infrastructure and financial data ingestion systems processing 6,000+ daily queries. Strong background in ML, algorithms, and systems design.
-
-Education
-======
-* **M.S. in Computer Science**, New York University, Courant Institute of Mathematical Sciences (Sep 2023 – May 2025), GPA: 3.632/4.0
-  * Coursework: Machine Learning, NLP, Distributed Systems, Operating Systems, Compilers, Algorithms
-* **B.S. in Computer Science & Mathematics**, Rutgers University (Sep 2019 – May 2023), GPA: 3.727/4.0
-  * Minor in Linguistics, graduated with great distinction
+Full-stack software engineer with production experience in distributed systems and data infrastructure. Overhauled a distributed workflow engine and built high-throughput financial data pipelines serving 6,000+ queries/day, cutting infrastructure costs 75%. Background in OCaml and language implementation, with graduate coursework spanning compilers, formal methods, and distributed systems.
 
 Work experience
 ======
@@ -31,38 +24,41 @@ Work experience
   * Executed zero-downtime database migrations on production MySQL
 
 * **Jun 2024 – Aug 2024: Product Management Intern**, Baidu – Beijing
-  * Worked cross-functionally with engineering and data teams at a $32B AI company to ship an LLM-powered natural language SQL product for enterprise business intelligence
-  * Designed and monitored production integration with AppBuilder, Baidu's internal LLM platform, coordinating with engineers on API contracts and rollout
-  * Managed delivery of 5 customer-facing products, reducing time-to-delivery by 40% through cross-team coordination
+  * Shipped an LLM-powered natural-language-to-SQL BI product at a $32B AI company, coordinating with engineering on production LLM integration; managed delivery of 5 customer-facing products, cutting time-to-delivery 40%.
+
+Education
+======
+* **M.S. in Computer Science**, New York University, Courant Institute of Mathematical Sciences (Sep 2023 – May 2025), GPA: 3.632/4.0
+  * Coursework: Machine Learning, NLP, Distributed Systems, Operating Systems, Compilers, Algorithms
+* **B.S. in Computer Science & Mathematics**, Rutgers University (Sep 2019 – May 2023), GPA: 3.727/4.0
+  * Minor in Linguistics, graduated with great distinction
+
+Skills
+======
+* **Programming Languages:** OCaml, Java, Python, C, C++, JavaScript, TypeScript, Go, SQL, LaTeX; Coq, LEAN (coursework)
+* **Tools:** React, Node.js, gRPC, Prisma, Temporal, GCP, Kubernetes, MySQL, Grafana, PyTorch, Flask, JUnit, ROS
+* **Specialized Skills:** Distributed Systems, Compiler Design, Machine Learning, Unit Testing, NLP, Formal Methods (coursework)
 
 Projects
 ======
+* **MiniOO** (github.com/v0lv0/minioo.git) (2023)
+  * Object-oriented language interpreter in OCaml: recursive-descent parser (Menhir/ocamllex), small-step operational semantics, and a static type checker
+
 * **Transit-Driven Retail Vacancy Prediction** (2024)
   * AI model predicting NYC retail vacancies using transit and crime data in Python & RapidMiner
   * Achieved prediction accuracy within a margin of fewer than 12 stores per area
-
-* **MiniOO** (github.com/v0lv0/minioo.git) (2023)
-  * Object-oriented programming language interpreter with type checking, built in OCaml using Menhir and Ocamllex
 
 * **BMRSs for Phonological Analysis** (github.com/rucll/bmrs) (2021 – 2023)
   * BMRS-based transducer in Python to model phonological transformations
   * Presented at the **Annual Meeting on Phonology 2022, UCLA**
 
-Skills
-======
-* **Programming Languages:** Java, Python, C, C++, OCaml, JavaScript, TypeScript, Go, LaTeX, SQL, Coq, LEAN
-* **Tools:** React, Node.js, gRPC, Prisma, Temporal, GCP, Kubernetes, MySQL, Grafana, PyTorch, Flask, JUnit, ROS
-* **Specialized Skills:** Machine Learning, NLP, Compiler Design, Formal Verification, Unit Testing, Distributed Systems
-
 Teaching
 ======
 * **Sep 2023 – May 2025: Data Structures Course Assistant**, New York University – New York City, NY
-  * Developed unit testing tools using JUnit in Java and shell, used to grade 800+ students' assignments per semester
-  * Independently led recitations and office hours for 60+ students per semester, with 100% positive feedback
+  * Developed JUnit/shell grading tools used for 800+ students' assignments per semester; independently led recitations and office hours for 60+ students per semester (100% positive feedback)
 
 * **Sep 2020 – Dec 2023: Intro to CS Head TA**, Rutgers University – New Brunswick, NJ
-  * Designed all recitation materials for a 1000+ student intro CS course in Java and led weekly sections
-  * Trained and managed 30+ section leaders per semester, fostering consistent and effective teaching among all sections
+  * Designed recitation materials and led weekly sections for a 1000+ student intro CS course; trained and managed 30+ section leaders per semester
 
 Achievements
 ======
