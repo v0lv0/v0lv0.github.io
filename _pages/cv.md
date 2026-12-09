@@ -13,7 +13,28 @@ redirect_from:
 
 Summary
 ======
-Full-stack software engineer with production experience in distributed systems and data pipelines. Built Temporal-based workflow infrastructure and financial data ingestion systems processing 6,000+ daily queries. Strong background in ML, algorithms, and systems design.
+Full-stack software engineer (1.5+ years) building web, backend, and LLM infrastructure for an AI financial research platform; NYU M.S. in Computer Science.
+
+Work experience
+======
+* **May 2025 – Present: Full-Stack Software Engineer, [Terminal X](https://terminal-x.ai)** – AI research platform for financial institutions, New York City
+  * Led a 4-engineer rewrite of the company's web app (Next.js, React, gRPC) and moved every user onto it in one cutover with no rollback needed; it serves enterprise clients on their own branded, SSO-enabled sites
+  * Built the offline installer, local-LLM routing, egress monitoring, and per-client manifests that enable air-gapped on-prem deployments of the platform
+  * Replaced LangChain with native provider SDKs and a multi-provider fallback layer, and built per-call LLM cost tracking by model, deployment, and client; reported spend now matches provider bills within 1%
+  * Built the LLM evaluation platform behind [VaR](https://terminal-x.ai/blog/introducing-var), the company's published finance LLM benchmark (22 models, 259 graded runs), replacing a spreadsheet process for picking which model runs each pipeline step
+  * Led the cleanup that made the production MySQL database nearly 7x smaller, moving caches and rarely-read data to S3 and dropping unused legacy tables
+  * Cut compute cost ~85% for background workloads (evals, cleanup jobs) by moving them off GCP to Hetzner workers deployed with Argo CD
+  * Improved Temporal workflow reliability with a timeout hierarchy, cancellation that propagates to running activities, compression for oversized payloads, and queue-jam alerts
+  * Built ingestion pipelines for 10+ financial data sources (SEC filings, earnings calls, market and real-estate data) with data-freshness monitoring across all of them
+
+* **Jun 2024 – Aug 2024: Product Management Intern**, Baidu – Beijing
+  * Designed and monitored the production integration of an LLM-powered natural-language-to-SQL BI product with Baidu's AppBuilder LLM platform, coordinating API contracts and rollout with engineering and data teams
+
+Skills
+======
+* **Programming Languages:** Java, Python, C, C++, OCaml, JavaScript, TypeScript, Go, LaTeX, SQL, Coq, LEAN
+* **Tools:** React, Next.js, Node.js, gRPC, Prisma, Temporal, MySQL, AWS, GCP, Kubernetes, Terraform, Argo CD, vLLM, Grafana, PyTorch, Flask, JUnit
+* **Specialized Skills:** Distributed Systems, LLM Infrastructure & Evaluation, Machine Learning, NLP, Compiler Design, Formal Verification
 
 Education
 ======
@@ -21,19 +42,6 @@ Education
   * Coursework: Machine Learning, NLP, Distributed Systems, Operating Systems, Compilers, Algorithms
 * **B.S. in Computer Science & Mathematics**, Rutgers University (Sep 2019 – May 2023), GPA: 3.727/4.0
   * Minor in Linguistics, graduated with great distinction
-
-Work experience
-======
-* **May 2025 – Present: Full-Stack Software Engineer, Project Pluto (Terminal X)** – New York City, NY
-  * Overhauled Temporal distributed workflow engine — upgraded library, fixed activity termination propagation, and implemented timeout hierarchy; reduced infrastructure costs by 75% through workflow optimizations
-  * Built automated data ingestion pipelines for 10+ financial sources (SEC, Green Street, thefly, Quartr) with real-time monitoring dashboards, supporting 6,000+ queries per day
-  * Led v2 frontend implementation — rebuilt the entire platform UI including landing page, answer page, source table, data room, and chat interface across the full stack (React, Node.js, gRPC, Prisma)
-  * Executed zero-downtime database migrations on production MySQL
-
-* **Jun 2024 – Aug 2024: Product Management Intern**, Baidu – Beijing
-  * Worked cross-functionally with engineering and data teams at a $32B AI company to ship an LLM-powered natural language SQL product for enterprise business intelligence
-  * Designed and monitored production integration with AppBuilder, Baidu's internal LLM platform, coordinating with engineers on API contracts and rollout
-  * Managed delivery of 5 customer-facing products, reducing time-to-delivery by 40% through cross-team coordination
 
 Projects
 ======
@@ -48,19 +56,13 @@ Projects
   * BMRS-based transducer in Python to model phonological transformations
   * Presented at the **Annual Meeting on Phonology 2022, UCLA**
 
-Skills
-======
-* **Programming Languages:** Java, Python, C, C++, OCaml, JavaScript, TypeScript, Go, LaTeX, SQL, Coq, LEAN
-* **Tools:** React, Node.js, gRPC, Prisma, Temporal, GCP, Kubernetes, MySQL, Grafana, PyTorch, Flask, JUnit, ROS
-* **Specialized Skills:** Machine Learning, NLP, Compiler Design, Formal Verification, Unit Testing, Distributed Systems
-
 Teaching
 ======
 * **Sep 2023 – May 2025: Data Structures Course Assistant**, New York University – New York City, NY
   * Developed unit testing tools using JUnit in Java and shell, used to grade 800+ students' assignments per semester
   * Independently led recitations and office hours for 60+ students per semester, with 100% positive feedback
 
-* **Sep 2020 – Dec 2023: Intro to CS Head TA**, Rutgers University – New Brunswick, NJ
+* **Sep 2020 – May 2023: Intro to CS Head TA**, Rutgers University – New Brunswick, NJ
   * Designed all recitation materials for a 1000+ student intro CS course in Java and led weekly sections
   * Trained and managed 30+ section leaders per semester, fostering consistent and effective teaching among all sections
 
