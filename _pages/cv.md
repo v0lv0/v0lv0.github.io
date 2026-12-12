@@ -32,9 +32,9 @@ Work experience
 
 Skills
 ======
-* **Programming Languages:** Java, Python, C, C++, OCaml, JavaScript, TypeScript, Go, LaTeX, SQL, Coq, LEAN
+* **Programming Languages:** Java, Python, C, C++, OCaml, JavaScript, TypeScript, Go, SQL, LaTeX
 * **Tools:** React, Next.js, Node.js, gRPC, Prisma, Temporal, MySQL, AWS, GCP, Kubernetes, Terraform, Argo CD, vLLM, Grafana, PyTorch, Flask, JUnit
-* **Specialized Skills:** Distributed Systems, LLM Infrastructure & Evaluation, Machine Learning, NLP, Compiler Design, Formal Verification
+* **Specialized Skills:** Distributed Systems, LLM Infrastructure & Evaluation, Machine Learning, NLP, Compiler Design, Formal Methods (Coq, Lean; coursework)
 
 Education
 ======
@@ -50,7 +50,7 @@ Projects
   * Achieved prediction accuracy within a margin of fewer than 12 stores per area
 
 * **MiniOO** (github.com/v0lv0/minioo.git) (2023)
-  * Object-oriented programming language interpreter with type checking, built in OCaml using Menhir and Ocamllex
+  * Object-oriented language interpreter in OCaml: Menhir/ocamllex parser, small-step operational semantics, and a static type checker
 
 * **BMRSs for Phonological Analysis** (github.com/rucll/bmrs) (2021 – 2023)
   * BMRS-based transducer in Python to model phonological transformations
